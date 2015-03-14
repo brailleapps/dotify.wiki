@@ -1,5 +1,5 @@
 # Introduction #
-Dotify has reached a point where it can be used reliably for daily production of most simple books. Yet, it still lacks support for some commonly used constructs such as tables, footnotes and mathematics. In addition, the context in which Dotify was born - the Daisy Pipeline - has since been rebuilt from scratch based on new technologies such as OSGi and XProc. Furthermore, the accomplishments of the Liblouis-project and the Braille modules of DP2 cannot, and should not, be ignored.
+Dotify has reached a point where it can be used reliably for daily production of most simple books. Yet, it still lacks support for some commonly used constructs such as tables and mathematics. In addition, the context in which Dotify was born - the Daisy Pipeline - has since been rebuilt from scratch based on new technologies such as OSGi and XProc. Furthermore, the accomplishments of the Liblouis-project and the Braille modules of DP2 cannot, and should not, be ignored.
 
 # Areas of interest #
 ## Integrating with Daisy Pipeline 2 ##
@@ -34,7 +34,7 @@ In order to be relevant to other organizations in the Daisy community, compatibi
   * Support the use of all Dotify components in an OSGi context
   * Maintain the option to use Dotify separate from Daisy Pipeline 2
 
-As part of the platform update, a review of the developer environment is needed. In particular, a dependency management solution will be needed for fine grained modularization and the build technology should be updated to Gradle. [Migration to Git](MoveToGit.md) is also planned.
+As part of the platform update, a review of the developer environment is needed. In particular, a dependency management solution will be needed for fine grained modularization and the build technology should be updated to Gradle. [Migration to Git](MoveToGit) is also planned.
 
 ## Integration and interchange ##
   * Add support for Liblouis translation tables
