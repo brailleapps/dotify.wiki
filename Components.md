@@ -13,17 +13,17 @@ In a modular work-flow, each module is focused on a specific task. Dotify is des
 
 ## Scope of Dotify ##
 The scope of Dotify includes the following top level components:
-  1. [Source format interpreter](SourceFormatInterpreter.md)
-  1. [Formatter](Formatter.md)
-  1. [Translator](Translator.md)
-  1. [Hyphenator](Hyphenator.md)
+  1. [Source format interpreter](SourceFormatInterpreter)
+  1. [Formatter](Formatter)
+  1. [Translator](Translator)
+  1. [Hyphenator](Hyphenator)
 
 The image below shows the relevant components in isolation.
 
 ![https://docs.google.com/drawings/d/1HduCLj3bXulcgdDwWaHuAM4Pfx0SM4V91JtZ9xXq2HQ/pub?w=1014&h=468&dummy=.jpg](https://docs.google.com/drawings/d/1HduCLj3bXulcgdDwWaHuAM4Pfx0SM4V91JtZ9xXq2HQ/pub?w=1014&h=468&dummy=.jpg)
 
 ### OBFL ###
-[OBFL](OBFL.md) also plays an important role in Dotify as it acts as a reference implementation for OBFL, but they are otherwise independent. Describing OBFL here helps avoid duplication when describing the other components.
+[OBFL](OBFL) also plays an important role in Dotify as it acts as a reference implementation for OBFL, but they are otherwise independent. Describing OBFL here helps avoid duplication when describing the other components.
 
 
 
