@@ -79,5 +79,5 @@ To render dynamic content, i.e. the result of a computation
 Originally modelled as a text-only subset of XSL-FO, but over time features exclusive to braille formatting have been included, such as volume templates and table of contents support. The aim is to be agnostic about braille, yet support all requirements of braille book formatting. In addition, OBFL aims to be declarative, like XSL-FO.
 
 ## Limitations ##
-DTD lacks expressiveness that would be useful when enforcing the intent of the format.
-Currently, no explicit support for tables or footnotes. However, not all possible renderings of these concepts require specialized support.
+1. DTD lacks expressiveness that would be useful when enforcing the intent of the format.
+1. No explicit support for tables. However, not all possible renderings of tables in braille require specialized support.
