@@ -1,5 +1,5 @@
 # Building and Running #
-
+**The following is not up to date.**
 ## Building the Project ##
 The distribution is built by running "build.xml" with Ant. "build.xml" can also generate Javadoc and run unit tests. All files related to this process should be placed in the "ant-build" folder. Files created as a result of running "build.xml" should be placed in "ant-build/output" and should not be added to the repository.
 
