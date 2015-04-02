@@ -5,9 +5,7 @@ Dotify has reached a point where it can be used reliably for daily production of
 ## Integrating with Daisy Pipeline 2 ##
 Dotify has a history with Daisy Pipeline. It was born there. And new versions of Dotify are still added to the Daisy Pipeline project. However, the original Daisy Pipeline has been superseded by a new version, which is largely incompatible with the old one. Therefore, some work must be done to integrate Dotify with Daisy Pipeline 2.
 
-For the time being, this has to be accomplished without breaking compatibility with the original Daisy Pipeline. That means:
-  * remaining compatible with a non-OSGi environment, e.g. discovery via the Java SPI
-  * keeping dependencies compatible
+This has to be accomplished without breaking compatibility with standalone use. This means remaining compatible with a non-OSGi environment, e.g. implementation discovery via the Java SPI.
 
 The image below shows an outline of possible integrations between Dotify and Daisy Pipeline 2.
 
