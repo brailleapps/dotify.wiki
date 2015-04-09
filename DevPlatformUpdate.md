@@ -1,3 +1,5 @@
+**The following is not up to date.**
+
 # Background #
 Several unresolved issues comes from the fact that Dotify is used in Daisy Pipeline 1. DP1 isn't compatible with current software development practices and any updates towards that end are unlikely as the project is nearing its end of life. In addition, a major platform update is currently in progress at MTM (the maintainer of this project), including moving to GIT (from SVN) and Gradle (from Ant).
 
