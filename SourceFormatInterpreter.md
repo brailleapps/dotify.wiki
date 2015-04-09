@@ -15,6 +15,7 @@ Java, StAX, XSLT, OBFL, Schematron, RelaxNG
   * Configuration presets (a group of configurable parameters)
   * Localization of texts added in this step, e.g. “caption”, “table of contents”, “image description”. The localizations can include variable data, such as volume number, page number etc, e.g. “volume 1”, “volume three”
   * Handling of all dtbook elements except elements in the note and table categories
+
 ## Design ##
 This component is designed to accept any file format and to delegate to different implementations depending on type. Typically, each format requires a completely different implementation.
 
