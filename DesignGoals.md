@@ -5,7 +5,7 @@ Java 1.6 or later
 ## Additional technologies ##
 Java SPI, StAX, OSGi, XSLT, Schematron, Relax NG
 
-Building and testing: JUnit, Ant, SVN
+Building and testing: JUnit, Gradle, Git
 
 ## Design Goals ##
 ### Reliable ###
