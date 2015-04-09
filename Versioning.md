@@ -18,4 +18,4 @@ For each new commit, review your changes and determine if the commit contains ch
 ## Snapshot strategy ##
 *Not implemented yet, but will be soon.*
 
-Components should ever have committed dependencies to snapshot versions. Instead, release the dependency often and write tests to test it before using it elsewhere.
+Components should never have committed dependencies to snapshot versions. Instead, release the dependency often and write tests to test it before using it elsewhere.
