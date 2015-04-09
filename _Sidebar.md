@@ -18,7 +18,7 @@
     * [[Repository Layout|RepositoryLayout]]
     * [[Building and Running|BuildAndRun]]
     * [[Javadoc|Javadoc]]
-    * [[Version Numbering|VersionNumbering]]
+    * [[Versioning|Versioning]]
  * [[Future Direction|FutureDirection]]
    * [[Developer Platform Update|DevPlatformUpdate]]
  * [[Other Implementations|OtherImplementations]]
