@@ -38,6 +38,7 @@ A block can have the following content:
   * Evaluation
   * Span (a piece of text that is in a different language or has another hyphenation policy compared to the surrounding text)
   * Style (a named style that affects the appearance of braille, e.g. emphasis, bold, etc)
+
 ### Page templates ###
   * Section properties
     * duplex/simplex
@@ -69,6 +70,9 @@ It supports multiple data sets, meaning that more than one list of entries can b
 It supports selection of the entire set or only entries found in the current volume. For example, this is useful in the case described above where only the first volume should contain headings from the entire document and the other volumes should contain headings from the current volume.
 
 It supports inserting additional text into the TOC at various places. Typically a TOC is preceded by some content, such as a heading (“Table of Contents”). In braille, this can also be useful to insert a text between volumes (if the full document scope is specified), e.g. allowing a heading for each group of entries collected from the same volume.
+
+### Footnotes ###
+...
 
 ### OBFL Evaluation Language ###
 The OBFL Evaluation Language provides basic logic and comparison functionality and is used for two distinct purposes:
