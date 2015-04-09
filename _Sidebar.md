@@ -9,7 +9,6 @@
     * [[Components|Components]]
       * [[Task System|DotifyTaskSystem]]
       * [[Source format interpreter|SourceFormatInterpreter]]
-      * [[OBFL|OBFL]]
       * [[Formatter|Formatter]]
       * [[Translator|Translator]]
       * [[Hyphenator|Hyphenator]]
