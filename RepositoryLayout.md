@@ -1,3 +1,5 @@
+**The following is not up to date.**
+
 # Repository Layout #
 The code is organized in these sub-projects:
   * [Dotify](DotifyAssembly)
