@@ -21,7 +21,7 @@ Dotify aims at a modular design of functional units that can be replaced or inte
 
 
 ## Performance ##
-Less than 10 seconds/book or 70 braille pages/second (based on a selection of novels) utilizing a single core of a modern PC (including JVM startup). This value could be reduced significantly by reusing the JVM for consecutive conversions and by utilizing more than one core.
+Less than 10 seconds/book or 70 braille pages/second (based on a selection of novels) utilizing a single core of a modern PC (including JVM startup). This value could be reduced significantly by reusing the JVM for consecutive conversions and by utilizing more than one core (JVM startup and application initialization accounts for up to 4 seconds of the total processing time).
 
 ## Limitations ##
 Out of the box, only Swedish braille is supported. However, depending on your requirements, it may be quite simple to add support for another locale. In addition, if you only want to extract formatted text from an XML-document, you could give it a try, regardless of language (well, almost). Dotify supports hyphenation of over 50 languages.
