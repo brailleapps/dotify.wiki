@@ -1,29 +1,26 @@
-**The following is not up to date.**
-
 # Repository Layout #
-The code is organized in these sub-projects:
-  * [Dotify](DotifyAssembly)
-  * DotifyDevtools
-  * [DotifyDevtoolsGUI](DotifyDevtoolsGUI)
-  * DotifyShared
-  * DotifyTranslator
-  * EpubTools
-
-The most important being [Dotify](DotifyAssembly), DotifyTranslator and DotifyShared.
-
-## OSGi compatible projects ##
-A number of projects have been created for the transition to an OSGi compatible structure. Code has been moved from other locations and the build scripts in the original locations have been updated to collect code from the new locations in order to maintain the build of the original jar-files.
-
-The OSGi compatible projects are:
-  * [dotify.api](DotifyAPI)
-  * [dotify.common](DotifyCommon)
-  * [dotify.devtools.gui](DotifyOsgiDevtools)
-  * [dotify.formatter.impl](DotifyFormatterImpl)
-  * [dotify.hyphenator.impl](DotifyHyphenatorImpl)
-  * [dotify.text.impl](DotifyTextImpl)
-  * [dotify.translator.impl](DotifyTranslatorImpl)
-
-## Encoding ##
 All code is encoded in UTF-8. This is particularly important in translation for two reasons:
   1. different languages require different sets of characters
   1. Unicode braille patterns are used to represent braille
+
+## Application ##
+The application is assembled in the [Dotify](https://github.com/joeha480/dotify/tree/master/Dotify) sub project.
+In addition to gradle dependencies, this sub project still makes use of some jars in the [DotifyShared](https://github.com/joeha480/dotify/tree/master/DotifyShared) sub project.
+
+## OSGi compatible sub projects ##
+The OSGi compatible sub projects have lower case names with at least one dot. The OSGi compatible projects are:
+  * [dotify.api](https://github.com/joeha480/dotify/tree/master/dotify.api)
+  * [dotify.common](https://github.com/joeha480/dotify/tree/master/dotify.common)
+  * [dotify.devtools.gui](https://github.com/joeha480/dotify/tree/master/dotify.devtools.gui)
+  * [dotify.formatter.impl](https://github.com/joeha480/dotify/tree/master/dotify.formatter.impl)
+  * [dotify.hyphenator.impl](https://github.com/joeha480/dotify/tree/master/dotify.hyphenator.impl)
+  * [dotify.text.impl](https://github.com/joeha480/dotify/tree/master/dotify.text.impl)
+  * [dotify.translator.impl](https://github.com/joeha480/dotify/tree/master/dotify.translator.impl)
+
+## Developer Tools ##
+  * [DotifyDevtools](https://github.com/joeha480/dotify/tree/master/DotifyDevtools)
+  * [DotifyDevtoolsGUI](https://github.com/joeha480/dotify/tree/master/DotifyDevtoolsGUI)
+
+## Other ##
+  * [EpubTools](https://github.com/joeha480/dotify/tree/master/EpubTools)
+
