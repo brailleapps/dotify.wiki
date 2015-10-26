@@ -5,4 +5,5 @@ The following is currently known not to be supported by the above implementation
 
 * marker-reference scope=volume and scope=document
 * the translate attribute
+* the orphans and widows attributes
 * the text-style attribute outside of header/footers
