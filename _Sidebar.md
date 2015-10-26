@@ -16,6 +16,7 @@
  * Coding
     * [[Repository Layout|RepositoryLayout]]
     * [[Building and Running|BuildAndRun]]
+    * [[Formatter Limitations|Formatter-Limitations]]
     * [[Javadoc|Javadoc]]
     * [[Versioning|Versioning]]
  * [[Future Direction|FutureDirection]]
