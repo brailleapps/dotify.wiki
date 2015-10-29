@@ -1,6 +1,6 @@
 # Design #
 ## Main technology ##
-Java 1.7 or later
+Java 7 or later
 
 ## Additional technologies ##
 Java SPI, StAX, OSGi, XSLT, Schematron, Relax NG
