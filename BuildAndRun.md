@@ -13,6 +13,9 @@ Files created as a result of running gradle are placed in the ``build`` director
 
 Note: Some files related to the build process are still placed in the "ant-build" folder.
 
+## IDE ##
+Files for Eclipse Mars exist in the repository.
+
 ## Testing ##
 Unit tests can performed by running 
 
