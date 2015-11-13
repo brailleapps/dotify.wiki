@@ -12,6 +12,14 @@ The minor segment should change when the API changes such that only implementers
 ### When to change the service segment ###
 The service segment should change when no changes to the API have taken place. E.g. when bugs are fixed (that do not change the API).
 
+## Offending versions ##
+The following releases break semantic versioning by using package versions identical to those in 1.x.y relases:
+
+- dotify.api:2.0.0
+- dotify.common:2.0.0
+- dotify.hyphenator:2.0.0
+- dotify.translator:2.0.0
+
 ## Updating the version number ##
 For each new commit, review your changes and determine if the commit contains changes that would require a change in major or minor version. If it does, compare the current snapshot version with the version number of the latest release (there should be a tag). If the latest release already has a lower major (in case of a major change) or lower minor version (in case of a minor change), you don't have to do anything. If it conflicts with the latest release, update the snapshot version so that it is possible to simply remove the snapshot suffix when the next release is prepared.
 
