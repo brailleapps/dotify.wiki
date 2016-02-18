@@ -8,6 +8,6 @@ The following is currently known not to be supported by the latest released impl
 * tables (incubating)
   * repeating headers
   * border intersections (see [issue #167](https://github.com/joeha480/dotify/issues/167))
-  * render cell-border next to table border (see [issue #168](https://github.com/joeha480/dotify/issues/168)
+  * render cell-border next to table border (see [issue #168](https://github.com/joeha480/dotify/issues/168))
   * table-row-spacing > 0
 * dynamic source data processing (incubating)
