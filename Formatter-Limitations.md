@@ -7,7 +7,7 @@ The following is currently known not to be supported by the latest released impl
 * the text-style attribute outside of header/footers
 * tables (incubating)
   * repeating headers
-  * more advanced page break control in tables
   * border intersections
   * render cell-border next to table border (if padding>0 or table-border=NONE)
+  * table-row-spacing > 0
 * dynamic source data processing (incubating)
