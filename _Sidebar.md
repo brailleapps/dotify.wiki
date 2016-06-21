@@ -1,6 +1,3 @@
-* [[User's Guide|UsersGuide]]
-   * [[Changes|Changes]]
-   * [[Translator Changes|TranslatorChanges]]
 * [[Developer's Guide|DevelopersGuide]]
  * [[Background|DotifyHistory]]
  * [[Design|DesignGoals]]
