@@ -13,7 +13,6 @@ Organization wide instructions are moving to: [[wiki project|https://github.com/
     * [[Points Of Interaction|PointsOfInteraction]]
  * Coding
     * [[Repository Layout|RepositoryLayout]]
-    * [[Formatter Limitations|Formatter-Limitations]]
     * [[Versioning|Versioning]]
  * [[Future Direction|FutureDirection]]
    * [[Developer Platform Update|DevPlatformUpdate]]
