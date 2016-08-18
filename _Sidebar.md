@@ -12,7 +12,6 @@
     * [[Points Of Interaction|PointsOfInteraction]]
  * Coding
     * [[Repository Layout|RepositoryLayout]]
-    * [[Building and Running|BuildAndRun]]
     * [[Formatter Limitations|Formatter-Limitations]]
     * [[Versioning|Versioning]]
  * [[Future Direction|FutureDirection]]
