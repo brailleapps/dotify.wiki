@@ -1,5 +1,0 @@
-# Introduction #
-Dotify Braille Translation System is an open source Braille translator written in Java.  Dotify is designed for collaborative, open source braille software development. It is maintained by the [Swedish Agency for Accessible Media](http://www.mtm.se) and it is used daily.
-
-Out of the box, only Swedish braille is supported. However, depending on your requirements, it may be quite simple to add support for another locale. In addition, if you only want to extract formatted text from an XML-document, you should give it a try, regardless of language (well, almost). Dotify supports hyphenation of over 50 languages.
-
